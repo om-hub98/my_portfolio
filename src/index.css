@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Warm earthy color palette - brown and cream tones */
+    --background: 40 40% 92%;
+    --foreground: 30 35% 25%;
+
+    --card: 40 50% 95%;
+    --card-foreground: 30 35% 25%;
+
+    --popover: 40 50% 95%;
+    --popover-foreground: 30 35% 25%;
+
+    /* Primary - Rich warm brown */
+    --primary: 28 45% 55%;
+    --primary-foreground: 40 50% 95%;
+
+    /* Secondary - Lighter brown/tan */
+    --secondary: 35 35% 70%;
+    --secondary-foreground: 30 35% 25%;
+
+    /* Muted - Soft cream */
+    --muted: 40 35% 85%;
+    --muted-foreground: 30 20% 45%;
+
+    /* Accent - Deep brown */
+    --accent: 25 40% 40%;
+    --accent-foreground: 40 50% 95%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 40 50% 95%;
+
+    --border: 35 30% 80%;
+    --input: 35 30% 80%;
+    --ring: 28 45% 55%;
+
+    --radius: 0.75rem;
+
+    /* Hero gradient */
+    --gradient-hero: linear-gradient(135deg, hsl(28 45% 55%), hsl(35 35% 70%));
+    
+    /* Subtle background gradient */
+    --gradient-subtle: linear-gradient(180deg, hsl(40 40% 92%), hsl(40 50% 95%));
+
+    /* Shadows with warm tones */
+    --shadow-warm: 0 10px 30px -10px hsl(28 45% 55% / 0.2);
+    --shadow-card: 0 4px 20px -4px hsl(28 45% 55% / 0.15);
+
+    /* Animation timing */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
